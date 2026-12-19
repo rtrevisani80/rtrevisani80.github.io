@@ -59,7 +59,8 @@ h1, h2, h3 { text-transform: uppercase; line-height: 1.02; }
   font: var(--display-weight) clamp(2.75rem, 6vw + 1rem, 7rem)/1.06 var(--font-display);
   letter-spacing: var(--tracking-display); text-transform: uppercase; color: var(--color-ink);
 }
-.motto mark { background: var(--color-accent); color: var(--color-accent-ink); padding: 0 0.08em; line-height: 1; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* blocco a sé: la fascia lime non deve coprire la riga sopra */
+.motto mark { display: inline-block; margin-top: 0.12em; padding: 0.04em 0.1em 0; line-height: 1; background: var(--color-accent); color: var(--color-accent-ink); }
 .motto-intro { margin-top: var(--space-xl); margin-left: auto; max-width: 40ch; color: var(--color-ink-2); }
 
 /* ---- metodo ---- */
